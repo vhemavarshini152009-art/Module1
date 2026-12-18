@@ -14,4 +14,4 @@ print('a')
 <img width="1202" height="622" alt="image" src="https://github.com/user-attachments/assets/645294e4-7a6e-4493-9c00-8a567238084e" />
 
 ## Result
-The expected Output is verified.
+The program executed successfully and produced the required output.
