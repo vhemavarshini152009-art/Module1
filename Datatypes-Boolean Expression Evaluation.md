@@ -29,3 +29,4 @@ print("d:", d)
 <img width="1566" height="470" alt="image" src="https://github.com/user-attachments/assets/08804ce3-10e7-441f-8a40-8a5ab81ab8b9" />
 
 ## Result
+The expected Output is verified.
